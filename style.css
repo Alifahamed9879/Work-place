@@ -1,0 +1,354 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "freight big pro";
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+
+.main {
+    background: #000;
+}
+
+
+.loader {
+    height: 100%;
+    width: 100%;
+    color: white;
+    background-color: rgb(0, 0, 0);
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 99;
+}
+
+.loader h1 {
+    font-size: 6.9vw;
+    font-weight: 100;
+    line-height: 5.5vw;
+    letter-spacing: -3;
+    position: relative;
+    z-index: 9;
+}
+
+
+
+.loader video {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    object-fit: cover;
+    z-index: 6;
+}
+
+
+
+
+.yellow1 {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-color: #F5E41B;
+    z-index: 8;
+}
+
+.yellow2 {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-color: #F5E41B;
+    z-index: 7;
+}
+
+
+.nav {
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    padding: 30px 50px;
+}
+
+.nav svg path {
+    fill: #000000;
+}
+
+
+
+.page1 {
+    height: 100vh;
+    width: 100%;
+    background-color: #F5E41B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: default;
+}
+
+
+
+.page1 h1 {
+    font-size: 6.9vw;
+    font-weight: 100;
+    line-height: 5.5vw;
+    letter-spacing: -3;
+}
+
+
+
+
+.page2 {
+    height: 100vh;
+    width: 100%;
+    background-color: #000000;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+
+.elem {
+    width: 100%;
+    position: relative;
+}
+
+
+.elem .blur {
+    position: absolute;
+    width: 35%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    background: linear-gradient(to right, #f5e31bfa, #f5e41b, #f5e31bf6);
+    box-shadow: 10px 0px 20px #f5e41b, -10px 0px 20px 100px #f5e41b;
+    z-index: 8;
+}
+
+
+.elem h1 {
+    font-size: 6.8vw;
+    text-transform: uppercase;
+    font-weight: 100;
+    position: relative;
+    z-index: 9;
+    line-height: 5vw;
+    cursor: pointer;
+}
+
+.elem .moving {
+    background-color: #F5E41B;
+    width: 100%;
+    white-space: nowrap;
+    padding: 8px 0;
+    top: 50%;
+    position: absolute;
+    transform: translate(0, -50%) scaleY(0);
+    transition: all ease 0.5s;
+    overflow: hidden;
+}
+
+.elem .moving .moving-in {
+    display: inline-block;
+    white-space: nowrap;
+    animation-name: moving;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+.elem .moving .moving-in h5 {
+    color: black;
+    display: inline-block;
+    font-size: 19px;
+    font-family: gilroy;
+    text-transform: uppercase;
+    margin-right: 35px;
+    font-weight: 500;
+    transition: all ease 0.5s;
+    transition-delay: 0.5s;
+    opacity: 0;
+}
+
+@keyframes moving {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-199%)
+    }
+}
+
+
+
+.elem:hover .moving {
+    transform: translate(0, -50%) scaleY(1);
+}
+
+.elem:hover .moving h5 {
+    opacity: 1;
+}
+
+
+.elem:hover h1 {
+    font-style: italic;
+    color: #000;
+}
+
+
+.page3 {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #FBE4D8;
+}
+
+
+.image-contener {
+    padding: 30px;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.image-div {
+    height: 40vw;
+    width: 28vw;
+    margin: 40px 24px;
+    background-color: crimson;
+    position: relative;
+    overflow: hidden;
+}
+
+.image-div img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: all ease 0.5s;
+}
+
+
+.overlay {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.158);
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    transition: all ease 0.5s;
+    cursor: pointer;
+    z-index: 9;
+}
+
+
+.overlay p {
+    font-size: 2vw;
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+    transition: all ease 0.5s;
+    line-height: 2.1vw;
+    opacity: 0;
+}
+
+
+.image-div:hover .overlay {
+    background-color: #000000;
+}
+
+
+.image-div:hover .overlay p {
+    opacity: 1;
+}
+
+
+.image-div:hover img {
+    scale: 1.1;
+}
+
+
+.footer{
+    height: 40vh;
+    width: 100%;
+    background-color: #FBE4D8;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+
+.footer .foot{
+    height: 50%;
+    width: 100%;
+    background-color: #000;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+
+
+.footer h2{
+    font-family: gilroy;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-size: 1.1vw;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.footer .foot h3{
+    padding-left: 30px;
+    font-size: 1.5vw;
+    font-weight: 200;
+    cursor: pointer;
+    font-family: gilroy;
+}
+
+
+
+.footer .footend{
+    height: 40%;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer .footend ul {
+    display: flex;
+    align-items: center;
+    gap: 20;
+    padding: 34px;
+}
+
+
+
+.footer .footend li{
+    list-style: none;
+    padding: 47px;
+    font-size: 1vw;
+    font-family: gilroy;
+    cursor: pointer;
+}
